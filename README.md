@@ -4,7 +4,7 @@ DCS Worldのミッションに、9頭のトナカイが引くサンタのそり�
 
 **確認済みのDCS: `2.9.34.31370`**
 
-English instructions are [below](#english).
+English: [README.en.md](README.en.md)
 
 ## 追加するファイル
 
@@ -39,25 +39,6 @@ English instructions are [below](#english).
 - AIによるプレゼントの投下は成功していません。
 - マルチプレイでは確認していません。
 
-## English
+## ライセンス
 
-This Mod adds Santa's sleigh with nine reindeer to DCS World as an AI aircraft. It cannot be flown by a player. No other Mod is required. Tested with DCS `2.9.34.31370`.
-
-**Install**
-
-1. Close DCS.
-2. If `Mods\aircraft\` already contains a `Santa Claus` folder, move it out of `Mods` first. This Mod cannot be used together with another Santa Mod that has the same aircraft ID.
-3. Extract the ZIP and copy its `Mods` folder into your profile, usually `Saved Games\DCS`. Do not delete your existing `Mods` folder.
-4. Check that `Saved Games\DCS\Mods\aircraft\Santa Claus\entry.lua` exists, then start DCS.
-
-To update, remove the old `Santa Claus` folder and install again. To uninstall, close DCS and remove only that folder. Nothing outside it is changed.
-
-**Use it in a mission**
-
-Add an aircraft in the Mission Editor, choose the type `Santa Claus` and an AI skill such as `Excellent`. For an air start, set the first waypoint to `Turning Point`. The sleigh can refuel from boom tankers, and presents can be loaded in the payload page.
-
-**Known limits**
-
-- On a moving carrier the reindeer may keep running while the sleigh stands still.
-- AI has not dropped presents successfully in our tests.
-- Multiplayer has not been tested.
+[MIT License](LICENSE)です。著作権表示とライセンス文を残せば、改変も再配布も自由にできます。無保証です。
