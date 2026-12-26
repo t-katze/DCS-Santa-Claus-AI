@@ -1,0 +1,2 @@
+-- One shape for every distance; a parcel is small.
+model = { lods = { { "present_bomb_1.edm", 20000 } } }

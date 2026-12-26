@@ -1,0 +1,10 @@
+-- Each shape is shown up to its distance in metres.
+model = {
+	collision_shell = "santas_sleigh_collision.edm",
+	lods = {
+		{ "santas_sleigh.edm", 120 },
+		{ "santas_sleigh_lod1.edm", 600 },
+		{ "santas_sleigh_lod2.edm", 2000 },
+		{ "santas_sleigh_lod3.edm", 50000 },
+	},
+}
